@@ -1,0 +1,11 @@
+# Java
+target/
+*.log
+
+
+# IDE
+workspace/
+
+
+# Archives
+*.zip
